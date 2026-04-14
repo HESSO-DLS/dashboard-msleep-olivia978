@@ -1,0 +1,8 @@
+jupyter
+nbclient
+nbformat
+plotly
+pandas
+seaborn
+itables
+gapminder
